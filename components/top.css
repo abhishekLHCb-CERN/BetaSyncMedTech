@@ -1,0 +1,138 @@
+.links-wrapper {
+  display: contents;
+}
+ 
+.links-thq-links-elm {
+  gap: var(--dl-layout-space-unit);
+  width: 125px;
+  height: 56px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-direction: column;
+  padding-bottom: 28px;
+}
+ 
+.links-container1 {
+  width: auto;
+  height: 50%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+ 
+.links-container2 {
+  flex: 0 0 auto;
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.links-link1 {
+  display: contents;
+}
+ 
+.links-icon11 {
+  color: var(--dl-color-gray-white);
+  width: 25px;
+  height: 24px;
+  text-decoration: none;
+}
+ 
+.links-link2 {
+  display: contents;
+}
+ 
+.links-icon15 {
+  color: var(--dl-color-gray-white);
+  width: 25px;
+  height: 24px;
+  text-decoration: none;
+}
+ 
+.links-link3 {
+  display: contents;
+}
+ 
+.links-icon17 {
+  color: var(--dl-color-gray-white);
+  width: 30px;
+  height: 23px;
+  padding-left: 1px;
+  margin-bottom: 2px;
+  text-decoration: none;
+}
+ 
+.top-fragment {
+  display: contents;
+}
+ 
+.top-text2 {
+  display: inline-block;
+}
+ 
+@media(max-width: 991px) {
+  .links-thq-links-elm {
+    gap: var(--dl-layout-space-unit);
+  }
+}
+
+.top-thq-top-elm {
+  width: 100%;
+  display: flex;
+  position: relative;
+  max-width: 1200px;
+  padding-top: -8px;
+  border-color: #3B3B3B;
+  flex-direction: column;
+  padding-bottom: var(--dl-layout-space-halfunit);
+  justify-content: space-between;
+  border-bottom-width: 1px;
+}
+ 
+.top-thq-right-elm {
+  gap: var(--dl-layout-space-fiveunits);
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: var(--dl-layout-space-threeunits);
+  flex-direction: row;
+  justify-content: flex-start;
+}
+ 
+.top-thq-category-elm {
+  width: 759px;
+  display: flex;
+  flex-direction: column;
+}
+ 
+.top-text1 {
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  margin-bottom: var(--dl-layout-space-unit);
+}
+ 
+.top-fragment {
+  display: contents;
+}
+ 
+.top-text2 {
+  display: inline-block;
+}
+ 
+.toproot-class-name {
+  padding-top: 0px;
+}
+ 
+@media(max-width: 991px) {
+  .top-thq-top-elm {
+    flex-direction: column;
+  }
+  .top-thq-right-elm {
+    gap: var(--dl-layout-space-twounits);
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>
+      BetaSync | Insulin Injections for Safer, Healthier Diabetes Care
+    </title>
+    <meta
+      name="description"
+      content="BetaSync offers AI-guided injection support to protect tissue, improve insulin absorption, and make diabetes care safer and more stable."
+    />
+    <meta
+      property="og:title"
+      content="BetaSync | Insulin Injections for Safer, Healthier Diabetes Care"
+    />
+    <meta
+      property="og:description"
+      content="BetaSync offers AI-guided injection support to protect tissue, improve insulin absorption, and make diabetes care safer and more stable."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 16px;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: none;
+        text-transform: none;
+        letter-spacing: normal;
+        line-height: 1.15;
+        color: var(--dl-color-gray-black);
+        background: var(--dl-color-gray-white);
+
+        fill: var(--dl-color-gray-black);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="shortcut icon"
+      href="public/favlcon.png"
+      type="icon/png"
+      sizes="32x32"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+    <style>
+       body::-webkit-scrollbar {
+         width: 0.5em;
+         z-index: 100;
+         background-color:transparent;
+       }
+
+
+      body::-webkit-scrollbar-thumb {
+         background-color:white;
+         box-shadow:0 -100vh 0 100vh #5128f5;//magic
+       }
+    </style>
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./index.css" rel="stylesheet" />
+
+      <div class="home-container10">
+        <section class="home-thq-hero-elm">
+          <header class="home-thq-header-elm">
+            <div id="mobile-menu" class="home-thq-mobile-navigation-elm">
+              <img
+                alt="logo_2"
+                src="public/Files/logo_2-1500h.png"
+                class="home-thq-logo-elm1"
+              />
+              <div class="home-thq-links-elm1">
+                <a href="#product" class="home-thq-text-elm1 Link">Solutions</a>
+                <a href="#how_it_works" class="home-thq-text-elm2 Link">
+                  How it works
+                </a>
+                <a href="#prices_page" class="home-link10 Link">Prices</a>
+              </div>
+              <div
+                id="close-mobile-menu"
+                class="home-thq-close-mobile-menu-elm"
+              >
+                <svg viewBox="0 0 804.5714285714286 1024" class="home-icon10">
+                  <path
+                    d="M741.714 755.429c0 14.286-5.714 28.571-16 38.857l-77.714 77.714c-10.286 10.286-24.571 16-38.857 16s-28.571-5.714-38.857-16l-168-168-168 168c-10.286 10.286-24.571 16-38.857 16s-28.571-5.714-38.857-16l-77.714-77.714c-10.286-10.286-16-24.571-16-38.857s5.714-28.571 16-38.857l168-168-168-168c-10.286-10.286-16-24.571-16-38.857s5.714-28.571 16-38.857l77.714-77.714c10.286-10.286 24.571-16 38.857-16s28.571 5.714 38.857 16l168 168 168-168c10.286-10.286 24.571-16 38.857-16s28.571 5.714 38.857 16l77.714 77.714c10.286 10.286 16 24.571 16 38.857s-5.714 28.571-16 38.857l-168 168 168 168c10.286 10.286 16 24.571 16 38.857z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <div class="home-thq-desktop-navigation-elm">
+              <nav class="home-thq-centered-elm">
+                <div class="home-thq-left-elm1">
+                  <img
+                    alt="pastedImage"
+                    src="public/Files/logo_2-1500h.png"
+                    class="home-thq-logo-elm2"
+                  />
+                  <div class="home-thq-links-elm2">
+                    <a href="#product" class="home-link11 Link">Product</a>
+                    <a href="#how_it_works" class="home-link12 Link">
+                      How it works
+                    </a>
+                    <a href="#prices_page" class="home-link13 Link">Prices</a>
+                  </div>
+                </div>
+                <div class="home-thq-right-elm1">
+                  <a href="#join_waitlist" class="home-link14">
+                    <div class="home-thq-get-started-elm1">
+                      <span class="home-text10">Join Waitlist</span>
+                    </div>
+                  </a>
+                  <div id="open-mobile-menu" class="home-thq-burger-menu-elm">
+                    <img
+                      alt="pastedImage"
+                      src="public/pastedimage-yxbd.svg"
+                      class="home-thq-mobile-menu-button-elm"
+                    />
+                  </div>
+                </div>
+              </nav>
+            </div>
+            <div>
+              <div class="home-container12">
+                <script defer="">
+                  document.addEventListener('DOMContentLoaded', function() {
+                    /*
+                    Mobile menu - Code Embed
+                    */
+
+                    // Mobile menu
+                    const mobileMenu = document.querySelector("#mobile-menu")
+
+                    // Buttons
+                    const closeButton = document.querySelector("#close-mobile-menu")
+                    const openButton = document.querySelector("#open-mobile-menu")
+
+                    // On openButton click, set the mobileMenu position left to -100vw
+                    openButton.addEventListener("click", function() {
+                        mobileMenu.style.transform = "translateX(0%)"
+                    })
+
+                    // On closeButton click, set the mobileMenu position to 0vw
+                    closeButton.addEventListener("click", function() {
+                        mobileMenu.style.transform = "translateX(100%)"
+                    })
+                  });
+                </script>
+              </div>
+            </div>
+          </header>
+          <header class="home-thq-content-elm">
+            <h1 class="home-text11">Take Control of Your Diabetes Care</h1>
+            <p class="home-text12">
+              BetaSync guides safer insulin injections using AI. Protect your
+              tissue, support better absorption, and feel more confident every
+              day.
+            </p>
+            <a href="#get_started" class="home-link15">
+              <div class="home-thq-get-started-elm2 Link">
+                <span class="home-text13">Get started</span>
+              </div>
+            </a>
+          </header>
+        </section>
+        <section id="get_started" class="home-thq-features-elm">
+          <div class="home-thq-title-elm">
+            <span class="home-text14">
+              Protect your body with smarter injections
+            </span>
+            <span class="home-text15">
+              Smarter injections. Healthier skin. Better daily control.
+            </span>
+          </div>
+          <div class="home-thq-cards-elm1">
+            <div class="home-container13">
+              <div class="card">
+                <img
+                  alt="pastedImage"
+                  src="public/pastedimage-l6p-200h.png"
+                  class="home-thq-icon-elm1"
+                />
+                <span class="home-text16">Scan</span>
+                <span class="home-text17">
+                  BetaSync scans the injection area and understands tissue
+                  condition before you inject.
+                </span>
+              </div>
+              <div class="home-thq-publish-elm card">
+                <img
+                  alt="pastedImage"
+                  src="public/pastedimage-mimg-200h.png"
+                  class="home-thq-icon-elm2"
+                />
+                <span class="home-text18">Guide</span>
+                <span class="home-text19">
+                  It recommends safer spots, avoids stressed tissue, and helps
+                  you rotate properly.
+                </span>
+              </div>
+            </div>
+            <div class="home-container14">
+              <div class="card home-thq-analyze-elm">
+                <img
+                  alt="pastedImage"
+                  src="public/pastedimage-fii6m-200h.png"
+                  class="home-thq-icon-elm3"
+                />
+                <span class="home-text20">Protect</span>
+                <span class="home-text21">
+                  It reduces repeated damage in the same areas and supports
+                  long-term skin health.
+                </span>
+              </div>
+              <div class="card">
+                <img
+                  alt="pastedImage"
+                  src="public/pastedimage-vyi5-200h.png"
+                  class="home-thq-icon-elm4"
+                />
+                <span class="home-text22">Support</span>
+                <span class="home-text23">
+                  It learns from past injections and helps you stay confident,
+                  consistent, and safe.
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="home-thq-quote-container-elm">
+          <div class="home-thq-quote-elm1">
+            <span class="home-thq-message-elm">
+              “BetaSync exists because people deserve better. Better safety.
+              Better outcomes. Better confidence. We are building technology
+              with purpose, driven by responsibility, leadership, and a
+              commitment to protect long-term health.”
+            </span>
+            <div class="home-thq-author-elm">
+              <img
+                alt="image"
+                src="public/Files/founder_photo-200h.png"
+                class="home-thq-avatar-elm"
+              />
+              <span class="home-thq-quote-elm2">
+                <span class="home-text24">—&nbsp; Abhishek Bohare</span>
+                <span>, Founder and CEO, BetaSync Inc.</span>
+              </span>
+            </div>
+          </div>
+        </section>
+        <section class="home-thq-statistics-elm">
+          <div class="home-container15">
+            <active-users-wrapper class="active-users-wrapper">
+              <!--ActiveUsers component-->
+              <div class="active-users-thq-active-users-elm metrics">
+                <span class="active-users-text1"><span>500+</span></span>
+                <span class="active-users-text2">
+                  <span>— Waitlist Signups</span>
+                </span>
+              </div>
+            </active-users-wrapper>
+            <active-users-wrapper-jlex class="active-users-wrapper-jlex">
+              <!--ActiveUsers component-->
+              <div class="active-users-thq-active-users-elm1 metrics">
+                <span class="active-users-text3"><span>5+</span></span>
+                <span class="active-users-text4">
+                  <span>— Clinical Advisors</span>
+                </span>
+              </div>
+            </active-users-wrapper-jlex>
+            <active-users-wrapper-rk85 class="active-users-wrapper-rk85">
+              <!--ActiveUsers component-->
+              <div class="active-users-thq-active-users-elm2 metrics">
+                <span class="active-users-text5"><span>3</span></span>
+                <span class="active-users-text6">
+                  <span>— Prototype Versions Built</span>
+                </span>
+              </div>
+            </active-users-wrapper-rk85>
+            <active-users-wrapper-rp08 class="active-users-wrapper-rp08">
+              <!--ActiveUsers component-->
+              <div class="active-users-thq-active-users-elm3 metrics">
+                <span class="active-users-text7"><span>2</span></span>
+                <span class="active-users-text8">
+                  <span>— National Awards</span>
+                </span>
+              </div>
+            </active-users-wrapper-rp08>
+          </div>
+        </section>
+        <section class="home-thq-banners-elm">
+          <div id="product" class="home-thq-banner-manage-elm">
+            <div class="home-container16">
+              <div class="home-thq-left-elm2">
+                <span class="sub-title">Intelligent Injection Guidance</span>
+                <span class="home-text27 title">
+                  Everything you need for safer injections, in one simple
+                  device.
+                </span>
+                <span class="home-text28">
+                  BetaSync uses built-in sensors to understand the condition of
+                  your skin before every injection. The device analyzes factors
+                  like pressure response and surface quality, then processes
+                  this information on its internal AI chip. No internet
+                  required. No data sent anywhere. Just instant, local
+                  intelligence you can trust.
+                </span>
+                <a href="#how_it_works" class="home-link16">
+                  <div class="home-thq-get-started-elm3 Link template-button">
+                    <span class="home-text29">How it works</span>
+                  </div>
+                </a>
+              </div>
+              <div class="home-thq-image-container-elm1">
+                <img
+                  alt="pastedImage"
+                  src="public/Files/device-1200w.png"
+                  class="home-thq-cards-image-elm1"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="home-thq-banner-advanced-analytics-elm">
+            <div class="home-thq-centered-container-elm1">
+              <div class="home-thq-image-container-elm2">
+                <img
+                  alt="pastedImage"
+                  src="public/Files/analytics_11-1200w.png"
+                  class="home-thq-cards-image-elm2"
+                />
+              </div>
+              <div class="home-thq-right-elm2">
+                <span class="sub-title">Reporting Metrics</span>
+                <h2 class="home-text31 title">
+                  Advanced analytics, easy to understand.
+                </h2>
+                <div class="home-thq-category-elm1">
+                  <span class="home-text32">Power reports</span>
+                  <span class="home-text33">
+                    BetaSync continuously learns from usage patterns to help you
+                    maintain healthy rotation habits. When needed, it presents
+                    information in a structured, easy-to-understand way so
+                    patients, caregivers, and clinicians can make informed
+                    decisions.
+                  </span>
+                </div>
+                <div class="home-thq-category-elm2">
+                  <span class="home-text34">Rotation integrity monitoring</span>
+                  <span class="home-text35">
+                    Track how frequently different areas are used, how long they
+                    rest, and whether rotation remains balanced over time.
+                    Presented clearly, without unnecessary noise.
+                  </span>
+                </div>
+                <div class="home-thq-category-elm3">
+                  <span class="home-text36">
+                    Insight that supports decisions
+                  </span>
+                  <span class="home-text37">
+                    Instead of overwhelming data, BetaSync highlights what is
+                    important. It identifies risk-prone behaviour, suggests
+                    improvement areas, and encourages safer, more consistent
+                    routines.
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="home-thq-banner-elm">
+            <div class="home-container17">
+              <div class="home-thq-left-elm3">
+                <span class="home-text38">Improve Routine</span>
+                <h2 class="home-text39 title">
+                  Smarter planning that supports your daily life
+                </h2>
+                <span class="home-text40">
+                  Know when a site is ready to use, when it needs more recovery
+                  time, and when to rotate. No stress. No micromanagement.
+                </span>
+              </div>
+              <div class="home-thq-image-container-elm3">
+                <img
+                  alt="pastedImage"
+                  src="public/Files/gui-1200w.png"
+                  class="home-thq-cards-image-elm3"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="how_it_works" class="home-thq-how-it-works-elm">
+          <div class="home-thq-centered-container-elm2">
+            <div class="home-thq-heading-elm1">
+              <span id="how_it_works" class="home-text41">How it works</span>
+              <span class="home-text42 title">
+                Being ready for every injection has never been easier
+              </span>
+            </div>
+            <div class="home-thq-category-elm4">
+              <div class="home-thq-headng-elm1">
+                <span class="home-text43">1 — Sign up</span>
+                <span class="home-text44">
+                  Create your profile, add your usual injection sites, and
+                  choose your preferred rotation rules. BetaSync learns your
+                  routine and starts tracking how often you use each site and
+                  how long it rests between injections. Connect your device and
+                  you are ready to go.
+                </span>
+                <div
+                  id="get"
+                  class="home-thq-get-started-elm4 Link template-button"
+                >
+                  <a href="#get_started" class="home-link17">Get started</a>
+                </div>
+              </div>
+              <div class="home-container18">
+                <img
+                  alt="pastedImage"
+                  src="public/Files/betasync%20inc.%20logo%20(4)-1200w.png"
+                  class="home-thq-pasted-image-elm1"
+                />
+              </div>
+            </div>
+            <div class="home-thq-row-elm">
+              <div class="home-thq-category-elm5">
+                <div class="home-thq-headng-elm2">
+                  <span class="home-text45">
+                    2 —&nbsp;Use for each injection
+                  </span>
+                  <span class="home-text46">
+                    Place the device on your skin before you inject. BetaSync
+                    checks if the site is ready, shows a clear “Ready” state, or
+                    suggests an alternative if the area still needs healing
+                    time. You get a simple yes or no, not a long list of
+                    numbers.
+                  </span>
+                </div>
+                <img
+                  alt="pastedImage"
+                  src="public/Files/analytics_11-1200w.png"
+                  class="home-thq-pasted-image-elm2"
+                />
+              </div>
+              <div class="home-thq-category-elm6">
+                <div class="home-thq-headng-elm3">
+                  <span class="home-text47">3 —&nbsp;Track and adjust</span>
+                  <span class="home-text48">
+                    See how your sites are used over days and weeks. BetaSync
+                    highlights patterns, flags overused areas, and reminds you
+                    when it is time to change region. You and your care team can
+                    review this history and adjust your plan with confidence.
+                  </span>
+                </div>
+                <img
+                  alt="pastedImage"
+                  src="public/Files/gui-1200w.png"
+                  class="home-thq-pasted-image-elm3"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="prices_page" class="home-thq-pricing-elm">
+          <div class="home-thq-centered-container-elm3">
+            <div class="home-thq-heading-elm2">
+              <span class="home-text49 title">
+                Pricing for all kind of businesses
+              </span>
+              <span class="home-text50">
+                Create next-generation solutions for small business customers
+                with pricing options that accommodate everyone.
+              </span>
+              <div class="home-thq-selection-elm">
+                <span class="home-text51">Monthly</span>
+                <span class="home-text52">Yearly</span>
+              </div>
+            </div>
+            <div class="home-thq-cards-elm2">
+              <div class="home-thq-card-elm1">
+                <span class="home-text53">Free</span>
+                <span class="home-text54">
+                  For personal learning and first-time users
+                </span>
+                <a href="#join_waitlist" class="home-link18">
+                  <div class="home-thq-get-started-elm5 Link template-button">
+                    <span class="home-text55">Start for free</span>
+                  </div>
+                </a>
+                <span class="home-text56">What's included</span>
+                <div class="home-thq-bullet-points-elm1">
+                  <div class="home-thq-point-elm10">
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="home-icon12"
+                    >
+                      <path
+                        d="M877.714 512c0 242.286-196.571 438.857-438.857 438.857s-438.857-196.571-438.857-438.857 196.571-438.857 438.857-438.857 438.857 196.571 438.857 438.857z"
+                      ></path>
+                    </svg>
+                    <span class="home-text57">Use core features</span>
+                  </div>
+                  <div class="home-thq-point-elm11">
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="home-icon14"
+                    >
+                      <path
+                        d="M877.714 512c0 242.286-196.571 438.857-438.857 438.857s-438.857-196.571-438.857-438.857 196.571-438.857 438.857-438.857 438.857 196.571 438.857 438.857z"
+                      ></path>
+                    </svg>
+                    <span class="home-text58">Basic reminders</span>
+                  </div>
+                </div>
+              </div>
+              <div class="home-thq-card-elm2">
+                <span class="home-text59">Pay as you go</span>
+                <span class="home-text60">
+                  For users who want full control without commitment
+                </span>
+                <a href="#join_waitlist" class="home-link19">
+                  <div class="home-thq-get-started-elm6 template-button">
+                    <span class="home-text61">
+                      <span>Upgrade now</span>
+                      <br />
+                    </span>
+                  </div>
+                </a>
+                <span class="home-text64">What's included</span>
+                <div class="home-thq-bullet-points-elm2">
+                  <div class="home-thq-point-elm12">
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="home-icon16"
+                    >
+                      <path
+                        d="M877.714 512c0 242.286-196.571 438.857-438.857 438.857s-438.857-196.571-438.857-438.857 196.571-438.857 438.857-438.857 438.857 196.571 438.857 438.857z"
+                      ></path>
+                    </svg>
+                    <span class="home-text65">Full access to all features</span>
+                  </div>
+                  <div class="home-thq-point-elm13">
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="home-icon18"
+                    >
+                      <path
+                        d="M877.714 512c0 242.286-196.571 438.857-438.857 438.857s-438.857-196.571-438.857-438.857 196.571-438.857 438.857-438.857 438.857 196.571 438.857 438.857z"
+                      ></path>
+                    </svg>
+                    <span class="home-text66">Unlimited site tracking</span>
+                  </div>
+                  <div class="home-thq-point-elm14">
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="home-icon20"
+                    >
+                      <path
+                        d="M877.714 512c0 242.286-196.571 438.857-438.857 438.857s-438.857-196.571-438.857-438.857 196.571-438.857 438.857-438.857 438.857 196.571 438.857 438.857z"
+                      ></path>
+                    </svg>
+                    <span class="home-text67">Smart rotation guidance</span>
+                  </div>
+                  <div class="home-thq-point-elm15">
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="home-icon22"
+                    >
+                      <path
+                        d="M877.714 512c0 242.286-196.571 438.857-438.857 438.857s-438.857-196.571-438.857-438.857 196.571-438.857 438.857-438.857 438.857 196.571 438.857 438.857z"
+                      ></path>
+                    </svg>
+                    <span class="home-text68">Analytics and reports</span>
+                  </div>
+                </div>
+              </div>
+              <div class="home-thq-card-elm3">
+                <span class="home-text69">Enterprise</span>
+                <span class="home-text70">
+                  For clinics, hospitals, and large programs
+                </span>
+                <a
+                  href="mailto:betasyncmedtechinc@gmail.com?subject=[Enterprise] Services Quotations"
+                  class="home-link20"
+                >
+                  <div class="home-thq-get-started-elm7 Link template-button">
+                    <span class="home-text71">
+                      <span>Contact us</span>
+                      <br />
+                    </span>
+                  </div>
+                </a>
+                <span class="home-text74">What's included</span>
+                <div class="home-thq-bullet-points-elm3">
+                  <div class="home-thq-point-elm16">
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="home-icon24"
+                    >
+                      <path
+                        d="M877.714 512c0 242.286-196.571 438.857-438.857 438.857s-438.857-196.571-438.857-438.857 196.571-438.857 438.857-438.857 438.857 196.571 438.857 438.857z"
+                      ></path>
+                    </svg>
+                    <span class="home-text75">Multi-patient management</span>
+                  </div>
+                  <div class="home-thq-point-elm17">
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="home-icon26"
+                    >
+                      <path
+                        d="M877.714 512c0 242.286-196.571 438.857-438.857 438.857s-438.857-196.571-438.857-438.857 196.571-438.857 438.857-438.857 438.857 196.571 438.857 438.857z"
+                      ></path>
+                    </svg>
+                    <span class="home-text76">Advanced analytics</span>
+                  </div>
+                  <div class="home-thq-point-elm18">
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="home-icon28"
+                    >
+                      <path
+                        d="M877.714 512c0 242.286-196.571 438.857-438.857 438.857s-438.857-196.571-438.857-438.857 196.571-438.857 438.857-438.857 438.857 196.571 438.857 438.857z"
+                      ></path>
+                    </svg>
+                    <span class="home-text77">Secure data integrations</span>
+                  </div>
+                  <div class="home-thq-point-elm19">
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="home-icon30"
+                    >
+                      <path
+                        d="M877.714 512c0 242.286-196.571 438.857-438.857 438.857s-438.857-196.571-438.857-438.857 196.571-438.857 438.857-438.857 438.857 196.571 438.857 438.857z"
+                      ></path>
+                    </svg>
+                    <span class="home-text78">
+                      Dedicated training and support
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="home-thq-testimonals-elm">
+          <div class="home-thq-left-elm4">
+            <span class="home-text79">Testimonals</span>
+            <span class="home-text80 title">
+              What people say about Betasync
+            </span>
+          </div>
+          <div class="home-thq-right-elm3">
+            <div class="home-thq-column-elm1">
+              <testimonal-wrapper class="testimonal-wrapper">
+                <!--Testimonal component-->
+                <div class="testimonal-thq-testimonal-elm testimonal">
+                  <span class="testimonal-text">
+                    <span>
+                      “I am personally really looking forward to this device. It
+                      feels like something that will truly make life easier.”
+                    </span>
+                  </span>
+                  <div class="testimonal-thq-author-elm">
+                    <div class="testimonal-thq-avatar-elm">
+                      <img
+                        alt="image"
+                        src="public/Files/woman-200h.png"
+                        class="testimonal-thq-image-elm"
+                      />
+                    </div>
+                    <div class="testimonal-thq-user-elm">
+                      <span class="testimonal-thq-name-elm">
+                        <span>Cathy</span>
+                      </span>
+                      <span class="testimonal-thq-divider-elm">—</span>
+                      <span class="testimonal-thq-from-elm">
+                        <span>London</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </testimonal-wrapper>
+              <testimonal-wrapper-tdqm class="testimonal-wrapper-tdqm">
+                <!--Testimonal component-->
+                <div class="testimonal-thq-testimonal-elm1 testimonal">
+                  <span class="testimonal-text1">
+                    <span>
+                      “I’m genuinely excited for BetaSync. It already feels like
+                      something I’ll be able to trust with my daily care
+                      routine, giving structure, support, and peace of mind.”
+                    </span>
+                  </span>
+                  <div class="testimonal-thq-author-elm1">
+                    <div class="testimonal-thq-avatar-elm1">
+                      <img
+                        alt="image"
+                        src="public/Files/woman-200h.png"
+                        class="testimonal-thq-image-elm1"
+                      />
+                    </div>
+                    <div class="testimonal-thq-user-elm1">
+                      <span class="testimonal-thq-name-elm1">
+                        <span>Amelia</span>
+                      </span>
+                      <span class="testimonal-thq-divider-elm1">—</span>
+                      <span class="testimonal-thq-from-elm1">
+                        <span>Social Club</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </testimonal-wrapper-tdqm>
+            </div>
+            <div class="home-thq-column-elm2">
+              <testimonal-wrapper-x1xy class="testimonal-wrapper-x1xy">
+                <!--Testimonal component-->
+                <div class="testimonal-thq-testimonal-elm2 testimonal">
+                  <span class="testimonal-text2">
+                    <span>“I’m really looking forward to using BetaSync.”</span>
+                  </span>
+                  <div class="testimonal-thq-author-elm2">
+                    <div class="testimonal-thq-avatar-elm2">
+                      <img
+                        alt="image"
+                        src="public/Files/man-200h.png"
+                        class="testimonal-thq-image-elm2"
+                      />
+                    </div>
+                    <div class="testimonal-thq-user-elm2">
+                      <span class="testimonal-thq-name-elm2">
+                        <span>Oliver</span>
+                      </span>
+                      <span class="testimonal-thq-divider-elm2">—</span>
+                      <span class="testimonal-thq-from-elm2">
+                        <span>London</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </testimonal-wrapper-x1xy>
+            </div>
+          </div>
+          <span class="home-text81">
+            <span>Show more</span>
+            <br />
+          </span>
+        </section>
+        <section class="home-thq-action-bar-elm">
+          <div class="home-thq-action-elm">
+            <div class="home-thq-heading-elm3">
+              <span class="home-text84 title">Get started with BetaSync!</span>
+              <span class="home-text85">
+                Make your daily diabetes care routine simpler, safer, and
+                stress-free.
+              </span>
+              <a href="#join_waitlist" class="home-link21">
+                <div class="home-thq-get-started-elm8 template-button">
+                  <span class="home-text86">
+                    <span>Start free</span>
+                    <br />
+                  </span>
+                </div>
+              </a>
+            </div>
+            <div class="home-thq-images-elm">
+              <img
+                alt="image"
+                src="public/Files/betasync%20inc.%20logo%20(4)-1200w.png"
+                class="home-image"
+              />
+            </div>
+          </div>
+        </section>
+        <footer id="join_waitlist" class="home-thq-footer-elm">
+          <form
+            data-form-id="f5639ff4-ff81-4342-acc9-c94bfc1a7b73"
+            class="home-form"
+          >
+            <input
+              type="text"
+              id="thq_socialsecurity_OY-c"
+              name="socialsecurity"
+              tabindex="-1"
+              spellcheck="false"
+              autocorrect="off"
+              placeholder="socialsecurity"
+              autocomplete="new-password"
+              autocapitalize="off"
+              data-form-field-id="thq_socialsecurity_OY-c"
+              class="home-textinput1 input"
+            />
+            <div class="home-container19">
+              <label class="home-text89">Stay updated on BetaSync</label>
+              <input
+                type="text"
+                id="thq_name_Ptlv"
+                name="stay updated on betasync"
+                placeholder="Name"
+                data-form-field-id="thq_name_Ptlv"
+                class="home-textinput2 input"
+              />
+            </div>
+            <div class="home-container20">
+              <input
+                type="email"
+                id="thq_email_lNtR"
+                name="email"
+                placeholder="Email"
+                data-form-field-id="thq_email_lNtR"
+                class="home-textinput3 input"
+              />
+            </div>
+            <button
+              id="thq_button_hVva"
+              name="button"
+              type="submit"
+              data-form-field-id="thq_button_hVva"
+              class="home-button button"
+            >
+              Subscribe
+            </button>
+            <span class="home-text90">
+              Join the waiting list to hear about trials, product updates, and
+              launch plans.&nbsp;By joining the waiting list you agree to our
+              Terms and Privacy Policy.
+            </span>
+          </form>
+          <top-wrapper class="top-wrapper" rootclassname="topundefined">
+            <!--Top component-->
+            <div class="top-thq-top-elm toproot-class-name">
+              <div class="top-thq-right-elm">
+                <div class="top-thq-category-elm">
+                  <span class="top-text1">
+                    <fragment class="home-fragment">
+                      <span class="home-text91">Connect with us!</span>
+                    </fragment>
+                  </span>
+                  <links-wrapper class="links-wrapper">
+                    <!--Links component-->
+                    <div class="links-thq-links-elm">
+                      <path
+                        d="M512 92.2c136.8 0 153 0.6 206.8 3 50 2.2 77 10.6 95 17.6 23.8 9.2 41 20.4 58.8 38.2 18 18 29 35 38.4 58.8 7 18 15.4 45.2 17.6 95 2.4 54 3 70.2 3 206.8s-0.6 153-3 206.8c-2.2 50-10.6 77-17.6 95-9.2 23.8-20.4 41-38.2 58.8-18 18-35 29-58.8 38.4-18 7-45.2 15.4-95 17.6-54 2.4-70.2 3-206.8 3s-153-0.6-206.8-3c-50-2.2-77-10.6-95-17.6-23.8-9.2-41-20.4-58.8-38.2-18-18-29-35-38.4-58.8-7-18-15.4-45.2-17.6-95-2.4-54-3-70.2-3-206.8s0.6-153 3-206.8c2.2-50 10.6-77 17.6-95 9.2-23.8 20.4-41 38.2-58.8 18-18 35-29 58.8-38.4 18-7 45.2-15.4 95-17.6 53.8-2.4 70-3 206.8-3zM512 0c-139 0-156.4 0.6-211 3-54.4 2.4-91.8 11.2-124.2 23.8-33.8 13.2-62.4 30.6-90.8 59.2-28.6 28.4-46 57-59.2 90.6-12.6 32.6-21.4 69.8-23.8 124.2-2.4 54.8-3 72.2-3 211.2s0.6 156.4 3 211c2.4 54.4 11.2 91.8 23.8 124.2 13.2 33.8 30.6 62.4 59.2 90.8 28.4 28.4 57 46 90.6 59 32.6 12.6 69.8 21.4 124.2 23.8 54.6 2.4 72 3 211 3s156.4-0.6 211-3c54.4-2.4 91.8-11.2 124.2-23.8 33.6-13 62.2-30.6 90.6-59s46-57 59-90.6c12.6-32.6 21.4-69.8 23.8-124.2 2.4-54.6 3-72 3-211s-0.6-156.4-3-211c-2.4-54.4-11.2-91.8-23.8-124.2-12.6-34-30-62.6-58.6-91-28.4-28.4-57-46-90.6-59-32.6-12.6-69.8-21.4-124.2-23.8-54.8-2.6-72.2-3.2-211.2-3.2v0z"
+                      ></path>
+                      <div class="links-container1">
+                        <div class="links-container2">
+                          <a
+                            href="https://www.instagram.com/betasync_medtech/"
+                            target="_blank"
+                            rel="noreferrer noopener"
+                            class="links-link1"
+                          >
+                            <svg
+                              width="32"
+                              height="32"
+                              viewBox="0 0 32 32"
+                              class="links-icon11"
+                            >
+                              <circle
+                                r="1.44"
+                                cx="22.406"
+                                cy="9.594"
+                                fill="currentColor"
+                              ></circle>
+                              <path
+                                d="M16 9.838A6.162 6.162 0 1 0 22.162 16A6.16 6.16 0 0 0 16 9.838M16 20a4 4 0 1 1 4-4a4 4 0 0 1-4 4"
+                                fill="currentColor"
+                              ></path>
+                              <path
+                                d="M16 6.162c3.204 0 3.584.012 4.849.07a6.6 6.6 0 0 1 2.228.413a3.98 3.98 0 0 1 2.278 2.278a6.6 6.6 0 0 1 .413 2.228c.058 1.265.07 1.645.07 4.85s-.012 3.583-.07 4.848a6.6 6.6 0 0 1-.413 2.228a3.98 3.98 0 0 1-2.278 2.278a6.6 6.6 0 0 1-2.228.413c-1.265.058-1.645.07-4.849.07s-3.584-.012-4.849-.07a6.6 6.6 0 0 1-2.228-.413a3.98 3.98 0 0 1-2.278-2.278a6.6 6.6 0 0 1-.413-2.228c-.058-1.265-.07-1.645-.07-4.849s.012-3.584.07-4.849a6.6 6.6 0 0 1 .413-2.228a3.98 3.98 0 0 1 2.278-2.278a6.6 6.6 0 0 1 2.228-.413c1.265-.058 1.645-.07 4.849-.07M16 4c-3.259 0-3.668.014-4.948.072a8.8 8.8 0 0 0-2.912.558a6.14 6.14 0 0 0-3.51 3.51a8.8 8.8 0 0 0-.558 2.913C4.014 12.333 4 12.74 4 16s.014 3.668.072 4.948a8.8 8.8 0 0 0 .558 2.912a6.14 6.14 0 0 0 3.51 3.51a8.8 8.8 0 0 0 2.913.558c1.28.058 1.688.072 4.947.072s3.668-.014 4.948-.072a8.8 8.8 0 0 0 2.913-.558a6.14 6.14 0 0 0 3.51-3.51a8.8 8.8 0 0 0 .557-2.913C27.986 19.667 28 19.26 28 16s-.014-3.668-.072-4.948a8.8 8.8 0 0 0-.558-2.912a6.14 6.14 0 0 0-3.51-3.51a8.8 8.8 0 0 0-2.913-.557C19.667 4.013 19.26 4 16 4"
+                                fill="currentColor"
+                              ></path>
+                            </svg>
+                          </a>
+                        </div>
+                        <a
+                          href="mailto:betasyncmedtechinc@gmail.com?subject=Support"
+                          class="links-link2"
+                        >
+                          <svg
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            class="links-icon15"
+                          >
+                            <path
+                              d="m21.84 8.561l-.09-.36a5 5 0 0 0-.47-1a4.75 4.75 0 0 0-1.82-1.74l-5.25-2.84a4.8 4.8 0 0 0-4.51 0l-5.25 2.84a4.75 4.75 0 0 0-1.82 1.74a4.3 4.3 0 0 0-.46 1v.14A4.6 4.6 0 0 0 2 9.571v7.62a4.76 4.76 0 0 0 4.75 4.75h10.5a4.75 4.75 0 0 0 4.75-4.75v-7.63a4.8 4.8 0 0 0-.16-1m-8.26 3.35a3.3 3.3 0 0 1-3.25 0L3.8 8.131q.045-.115.11-.22a3.25 3.25 0 0 1 1.25-1.19l5.25-2.84a3.2 3.2 0 0 1 1.54-.39a3.24 3.24 0 0 1 1.55.39l5.25 2.84a3.22 3.22 0 0 1 1.4 1.5z"
+                              fill="currentColor"
+                            ></path>
+                          </svg>
+                        </a>
+                        <a
+                          href="https://www.linkedin.com/in/betasync-medtech-inc-ab8580398/"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          class="links-link3"
+                        >
+                          <svg
+                            width="128"
+                            height="128"
+                            viewBox="0 0 128 128"
+                            class="links-icon17"
+                          >
+                            <path
+                              d="M116 3H12a8.91 8.91 0 0 0-9 8.8v104.42a8.91 8.91 0 0 0 9 8.78h104a8.93 8.93 0 0 0 9-8.81V11.77A8.93 8.93 0 0 0 116 3M39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1 1 10.49-10.5a10.5 10.5 0 0 1-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"
+                              fill="currentColor"
+                            ></path>
+                          </svg>
+                        </a>
+                        <path
+                          d="M384 384h177.106v90.782h2.532c24.64-44.194 84.958-90.782 174.842-90.782 186.946 0 221.52 116.376 221.52 267.734v308.266h-184.61v-273.278c0-65.184-1.334-149.026-96.028-149.026-96.148 0-110.82 70.986-110.82 144.292v278.012h-184.542v-576z"
+                        ></path>
+                      </div>
+                      <path
+                        d="M512 249c-145.2 0-263 117.8-263 263s117.8 263 263 263 263-117.8 263-263c0-145.2-117.8-263-263-263zM512 682.6c-94.2 0-170.6-76.4-170.6-170.6s76.4-170.6 170.6-170.6c94.2 0 170.6 76.4 170.6 170.6s-76.4 170.6-170.6 170.6z"
+                      ></path>
+                      <path
+                        d="M846.8 238.6c0 33.91-27.49 61.4-61.4 61.4s-61.4-27.49-61.4-61.4c0-33.91 27.49-61.4 61.4-61.4s61.4 27.49 61.4 61.4z"
+                      ></path>
+                      <path
+                        d="M585.143 512c0-80.571-65.714-146.286-146.286-146.286s-146.286 65.714-146.286 146.286 65.714 146.286 146.286 146.286 146.286-65.714 146.286-146.286zM664 512c0 124.571-100.571 225.143-225.143 225.143s-225.143-100.571-225.143-225.143 100.571-225.143 225.143-225.143 225.143 100.571 225.143 225.143zM725.714 277.714c0 29.143-23.429 52.571-52.571 52.571s-52.571-23.429-52.571-52.571 23.429-52.571 52.571-52.571 52.571 23.429 52.571 52.571zM438.857 152c-64 0-201.143-5.143-258.857 17.714-20 8-34.857 17.714-50.286 33.143s-25.143 30.286-33.143 50.286c-22.857 57.714-17.714 194.857-17.714 258.857s-5.143 201.143 17.714 258.857c8 20 17.714 34.857 33.143 50.286s30.286 25.143 50.286 33.143c57.714 22.857 194.857 17.714 258.857 17.714s201.143 5.143 258.857-17.714c20-8 34.857-17.714 50.286-33.143s25.143-30.286 33.143-50.286c22.857-57.714 17.714-194.857 17.714-258.857s5.143-201.143-17.714-258.857c-8-20-17.714-34.857-33.143-50.286s-30.286-25.143-50.286-33.143c-57.714-22.857-194.857-17.714-258.857-17.714zM877.714 512c0 60.571 0.571 120.571-2.857 181.143-3.429 70.286-19.429 132.571-70.857 184s-113.714 67.429-184 70.857c-60.571 3.429-120.571 2.857-181.143 2.857s-120.571 0.571-181.143-2.857c-70.286-3.429-132.571-19.429-184-70.857s-67.429-113.714-70.857-184c-3.429-60.571-2.857-120.571-2.857-181.143s-0.571-120.571 2.857-181.143c3.429-70.286 19.429-132.571 70.857-184s113.714-67.429 184-70.857c60.571-3.429 120.571-2.857 181.143-2.857s120.571-0.571 181.143 2.857c70.286 3.429 132.571 19.429 184 70.857s67.429 113.714 70.857 184c3.429 60.571 2.857 120.571 2.857 181.143z"
+                      ></path>
+                    </div>
+                  </links-wrapper>
+                </div>
+              </div>
+            </div>
+          </top-wrapper>
+          <div class="home-thq-bottom-elm">
+            <img
+              alt="pastedImage"
+              src="public/Files/betasync%20inc.%20logo%20(2)-200h.png"
+              class="home-thq-branding-elm"
+            />
+            <span class="home-text92">
+              Copyright © BetaSync MedTech Inc. - 2026
+            </span>
+          </div>
+        </footer>
+      </div>
+      <link rel="canonical" href="https://www.betasyncmedtech.com/" />
+    </div>
+  </body>
+</html>

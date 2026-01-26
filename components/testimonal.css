@@ -1,0 +1,67 @@
+.testimonal-thq-testimonal-elm {
+  position: relative;
+}
+ 
+.testimonal-text {
+  line-height: 24px;
+}
+ 
+.testimonal-thq-author-elm {
+  gap: var(--dl-layout-space-unit);
+  display: flex;
+  margin-top: var(--dl-layout-space-unit);
+  align-items: center;
+  flex-direction: row;
+}
+ 
+.testimonal-thq-avatar-elm {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+ 
+.testimonal-thq-image-elm {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  object-fit: cover;
+  border-radius: 50%;
+}
+ 
+.testimonal-thq-user-elm {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+ 
+.testimonal-thq-name-elm {
+  color: rgb(0, 0, 0);
+  font-style: normal;
+  font-weight: 600;
+}
+ 
+.testimonal-thq-divider-elm {
+  margin-left: var(--dl-layout-space-halfunit);
+  margin-right: var(--dl-layout-space-halfunit);
+}
+ 
+.testimonal-thq-from-elm {
+  color: rgb(0, 0, 0);
+}
+ 
+@media(max-width: 767px) {
+  .testimonal-text {
+    font-size: 14px;
+    line-height: 21px;
+  }
+  .testimonal-thq-image-elm {
+    width: 28px;
+    height: 28px;
+  }
+  .testimonal-thq-name-elm {
+    font-size: 14px;
+  }
+  .testimonal-thq-from-elm {
+    font-size: 14px;
+  }
+}
